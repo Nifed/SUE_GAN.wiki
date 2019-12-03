@@ -28,6 +28,10 @@ Each of those array are two dimensions and are composed like this:
 * 7 : Pop
 * 8 : Rock 
 
+```python
+{1: 'Electronic', 2: 'Experimental', 3: 'Folk', 4: 'Hip-Hop', 5: 'Instrumental', 6: 'International', 7: 'Pop', 8: 'Rock'}
+```
+
 ## Useful functions
 
 ### Read a npz file and store datas
@@ -37,5 +41,19 @@ npzfile = np.load('test_spectrograms.npz')
 x_test = npzfile['arr_0'] # Spectrograms array
 y_test = npzfile['arr_1'] # Associated genres IDs
 ```
+
+### Display a spectrogram
+
+```python
+def display_sample_spectrogram(array_index):
+   
+   spectogram = X_train[array_index]
+   plt.figure(figsize=(10, 5))
+   librosa.display.specshow(spectogram.T, y_axis='mel', x_axis='time')
+   plt.colorbar(format='%+2.0f dB')
+   plt.title('Melspectogram for index ' + str(array_index))
+   plt.tight_layout()
+```
+
 
  
