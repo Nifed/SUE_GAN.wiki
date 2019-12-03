@@ -38,7 +38,7 @@ Each of those array are two dimensions and are composed like this:
 
 ```python
 npzfile = np.load('test_spectrograms.npz')
-x_test = npzfile['arr_0'] # Spectrograms array
+x_test = npzfile['arr_0'] # Spectrograms arrays
 y_test = npzfile['arr_1'] # Associated genres IDs
 ```
 
@@ -47,7 +47,7 @@ y_test = npzfile['arr_1'] # Associated genres IDs
 ```python
 def display_sample_spectrogram(array_index):
    
-   spectogram = X_train[array_index]
+   spectogram = X_train[array_index] # spectrogram available at index "array_index"
    plt.figure(figsize=(10, 5))
    librosa.display.specshow(spectogram.T, y_axis='mel', x_axis='time')
    plt.colorbar(format='%+2.0f dB')
