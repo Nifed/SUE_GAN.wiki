@@ -12,10 +12,10 @@ Those data are spreaded in three different '.npz' (numpy archives) files, respec
 
 ## Array structure
 
-Each of those array are two dimensions and are composed like this:
+Each of those arrays is two dimensions and are composed like this:
 
-* Index 0 : 2D array that contain all the Mel Spectogram index/value
-* Index 1 : Spectogram music genres index (see section below for index details)
+* Index 0: a 2D array that contains all the Mel Spectograms indexes/values
+* Index 1: Spectrogram music genres index (see the section below for index details)
 
 ## Music genre index values
 
@@ -34,7 +34,7 @@ Each of those array are two dimensions and are composed like this:
 
 ## Useful functions
 
-### Read a npz file and store datas
+### Read a '.npz' file and store data
 
 ```python
 npzfile = np.load('test_spectrograms.npz')
