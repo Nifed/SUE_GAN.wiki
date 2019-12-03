@@ -8,7 +8,7 @@ Those data are spreaded in three different '.npz' (numpy archives) files, respec
 
 * test_spectrograms.npz (10% of total data - ~ 800 samples)
 * validation_spectrograms.npz (10% of total data - ~ 800 samples)
-* traning_spectrograms.npz (80% of total data - ~ 5400 samples) **TO CREATE**
+* traning_spectrograms.npz (80% of total data - ~ 6400 samples) **TO CREATE**
 
 ## Array structure
 
